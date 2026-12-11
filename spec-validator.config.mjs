@@ -39,6 +39,7 @@ export default defineConfig(tableRequirements(), {
     }),
     book: true,
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern:
         "^spec/src/(?:sanitization|spec-governance|architecture)\\.md$",

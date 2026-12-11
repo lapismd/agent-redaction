@@ -17,7 +17,7 @@
 | AR-PKG-002     | Implemented | scripts/npm-release.test.mjs; .github/workflows/ci.yml; .github/workflows/release.yml; pnpm test:release; npm-production artifact checksum and registry provenance gates |
 | AR-ARCH-001    | Implemented | scripts/architecture.test.mjs; pnpm check:architecture                                                                                                                   |
 | AR-GOV-001     | Implemented | pnpm spec:check                                                                                                                                                          |
-| AR-GOV-002     | Implemented | pnpm spec:check                                                                                                                                                          |
+| AR-GOV-002     | Implemented | Shared content-based dependency policy; spec checks retain implementation mappings and functional lanes.                                                                 |
 | AR-GOV-003     | Implemented | pnpm spec:check                                                                                                                                                          |
 | AR-GOV-004     | Implemented | pnpm check:format                                                                                                                                                        |
 | AR-GOV-005     | Implemented | README.md; public-export example compilation; package checks                                                                                                             |

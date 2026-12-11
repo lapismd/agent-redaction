@@ -1,5 +1,11 @@
 # Specification governance
 
+Existing dependency version updates and lockfile refreshes MAY omit canonical
+edits for every author on PRs and main. Complete before/after content determines
+the exemption; implementation, scripts, identities and dependency scope changes
+retain mapped requirements. Functional, audit, packaging and release gates remain
+required. Manifests and lockfiles own current versions.
+
 Dependency automation's specification wrapper maps to sanitization alongside
 the existing release helpers. Trusted dependency-bot PRs use the PR-author
 exemption; ordinary PRs and functional checks retain their existing gates.
